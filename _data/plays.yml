@@ -65,6 +65,10 @@
   bgg_id: 63268
   plays: 2
   last: 2025-09-15
+- name: "Excalibur"
+  bgg_id: 434172
+  plays: 2
+  last: 2026-11-23
 - name: "Figment"
   bgg_id: 439209
   plays: 2
@@ -73,6 +77,10 @@
   bgg_id: 194626
   plays: 2
   last: 2026-03-07
+- name: "Magical Athlete"
+  bgg_id: 454103
+  plays: 2
+  last: 2026-11-23
 - name: "Panda Royale"
   bgg_id: 398996
   plays: 2
@@ -149,10 +157,6 @@
   bgg_id: 307963
   plays: 1
   last: 2026-01-19
-- name: "Excalibur"
-  bgg_id: 434172
-  plays: 1
-  last: 2026-09-28
 - name: "Feed the Kraken"
   bgg_id: 271601
   plays: 1
@@ -177,10 +181,6 @@
   bgg_id: 311322
   plays: 1
   last: 2026-09-28
-- name: "Magical Athlete"
-  bgg_id: 454103
-  plays: 1
-  last: 2026-11-04
 - name: "Martian Dice"
   bgg_id: 99875
   plays: 1
